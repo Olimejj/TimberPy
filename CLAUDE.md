@@ -1,0 +1,73 @@
+# timberpy
+
+A reskin of the open-source visual novel engine **Ren'Py**, made friendlier
+for **high school students** in game development classes. The name is
+**timberpy** (it was "timpy" at first). Keep it easy to rename anyway: one
+constant or config value, not scattered through the code.
+
+## Goals
+
+1. **A launcher that feels approachable for teens.** Clear wording, a clean
+   modern look, less jargon. Keep the features Ren'Py already has. This is a
+   reskin, not a rewrite.
+2. **A great built-in tutorial.** It replaces the default tutorial and
+   guide character. No anime-girl guide. Pick a neutral, friendly approach
+   (for example an original non-anime character, a mascot, or a narrator
+   style) and propose options before building one.
+3. The tutorial teaches by doing: short steps, each ending with something the
+   student made that runs. Assume students are about 14–18, have little or
+   no coding experience, and are working in a classroom.
+
+## About the person you're working with
+
+- Teaches game development. Knows Python fairly well. New to Ren'Py internals.
+- Explain Ren'Py-specific concepts (screen language, ATL, the launcher being
+  a Ren'Py project itself, etc.) briefly when they first come up.
+
+## Environment: read this
+
+- You are in a rootless Podman container. The project is mounted at
+  `/workspace`. See the container rules you were given separately and follow
+  them.
+- **There is no display.** You can't open the launcher or play the game.
+  The user tests visually on the host. When a change needs checking by eye,
+  say exactly what to open and what to look for.
+- Use Ren'Py's `lint` (run headless, e.g. with `SDL_VIDEODRIVER=dummy` and
+  `SDL_AUDIODRIVER=dummy` if needed) to check scripts after changes. Get it
+  working early.
+- Tools you install during a session don't persist after it ends. If
+  something is needed every time, tell the user so it can be added to the
+  container image.
+
+## How to work
+
+- **Start by surveying, not changing.** First session: figure out how best
+  to bring Ren'Py into this repo (upstream source from GitHub vs the
+  prebuilt SDK, and how the user will run it on the host for testing). Map
+  where the launcher UI, theme/GUI settings and the tutorial live. Then
+  propose a plan and wait for approval.
+- Keep our changes easy to tell apart from upstream Ren'Py, so upstream
+  updates can be merged later. Note in this file where our changes live once
+  that's decided.
+- Small, reviewable steps. Commit after each working step with a clear
+  message. Ask before deleting large amounts of upstream code or rewriting
+  history.
+- Check licensing: Ren'Py is mostly MIT, but bundled libraries, fonts and
+  art may differ. Keep a `LICENSES.md` noting what we kept, replaced or
+  added. Don't reuse the default tutorial art or character.
+- Original art isn't available yet. Use simple placeholders and keep a list
+  of art that's needed.
+
+## Decisions log
+
+Record decisions here as they're made (date, decision, why).
+
+- 2026-12-07: project started; working name "timpy".
+- 2026-12-07: renamed from "timpy" to **timberpy**.
+- 2026-12-07: the tutorial guide is an original **timber wolf** mascot (the
+  school's mascot). For now the wolf is also the narrator, so the tutorial
+  has a single guide voice. Placeholder art until real art is available.
+- 2026-12-07: the wolf is called **"T-Wolf"** for now (placeholder; keep the
+  name in one constant).
+- 2026-12-07: platforms: the teacher tests on **Linux and macOS**; students
+  use **Windows**. Scripts and instructions must work on all three.
