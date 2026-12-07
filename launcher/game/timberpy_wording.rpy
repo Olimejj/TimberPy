@@ -156,3 +156,62 @@ translate None strings:
 
     old "Return"
     new "Back"
+
+    # "Ren'Py" meaning this program ##########################################
+    # Messages that mean "the program you're using" say [TIMBERPY_NAME].
+    # Ones about Ren'Py itself (versions, update channels, docs, website, the
+    # VS Code Ren'Py extension) are left as upstream wrote them.
+
+    old "Ren'Py is scanning the project..."
+    new "[TIMBERPY_NAME] is scanning your game..."
+
+    old "Scanning Ren'Py files..."
+    new "Scanning your script files..."
+
+    old "Ren'Py has set the projects directory to:"
+    new "[TIMBERPY_NAME] will keep your games in:"
+
+    old "Ren'Py is running from a read only folder. Some functionality will not work."
+    new "[TIMBERPY_NAME] is running from a folder it can't save in, so some features won't work. Try copying the [TIMBERPY_NAME] folder somewhere else, like Documents."
+
+    old "Open Ren'Py SDK Directory"
+    new "Open [TIMBERPY_NAME] Folder"
+
+    old "A text editor is the program you'll use to edit Ren'Py script files. Here, you can select the editor Ren'Py will use. If not already present, the editor will be automatically downloaded and installed."
+    new "A code editor is the program you use to write your game's script files. Pick the one [TIMBERPY_NAME] should open. If it isn't installed yet, it will be downloaded and installed for you."
+
+    old "Prevents Ren'Py from opening a text editor."
+    new "[TIMBERPY_NAME] won't open a code editor."
+
+    old "Building distributions failed:\n\nThe project is the Ren'Py Tutorial, which can't be distributed outside of Ren'Py. Consider using The Question as a test project."
+    new "The tutorial can't be packaged for sharing. Try packaging one of your own games, or The Question."
+
+    old "Ren'Py is extracting dialogue...."
+    new "[TIMBERPY_NAME] is exporting dialogue..."
+
+    old "Ren'Py has finished extracting dialogue. The extracted dialogue can be found in dialogue.[persistent.dialogue_format] in the base directory."
+    new "Dialogue exported! You'll find it in dialogue.[persistent.dialogue_format] in your game's folder."
+
+    old "Ren'Py is generating translations...."
+    new "[TIMBERPY_NAME] is creating translation files..."
+
+    old "Ren'Py has finished generating [language] translations."
+    new "Done! [TIMBERPY_NAME] created the [language] translation files."
+
+    old "Ren'Py is extracting string translations..."
+    new "[TIMBERPY_NAME] is extracting string translations..."
+
+    old "Ren'Py has finished extracting [language] string translations."
+    new "[TIMBERPY_NAME] has finished extracting [language] string translations."
+
+    old "Ren'Py is merging string translations..."
+    new "[TIMBERPY_NAME] is merging string translations..."
+
+    old "Ren'Py has finished merging [language] string translations."
+    new "[TIMBERPY_NAME] has finished merging [language] string translations."
+
+    old "To build Android packages, please download RAPT, unzip it, and place it into the Ren'Py directory. Then restart the Ren'Py launcher."
+    new "To build Android packages, please download RAPT, unzip it, and place it into the [TIMBERPY_NAME] folder. Then restart [TIMBERPY_NAME]."
+
+    old "To build iOS packages, please download renios, unzip it, and place it into the Ren'Py directory. Then restart the Ren'Py launcher."
+    new "To build iOS packages, please download renios, unzip it, and place it into the [TIMBERPY_NAME] folder. Then restart [TIMBERPY_NAME]."
