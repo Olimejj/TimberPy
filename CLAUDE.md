@@ -77,6 +77,9 @@ constant or config value, not scattered through the code.
   `translate None strings:` block to replace upstream English text without
   editing the screens. Run `scripts/check-wording.py` after changing it or
   merging a Ren'Py update; an `old` string that doesn't match does nothing.
+- `gui/game/script.rpy` (the starter script copied into every new game) is
+  fully replaced with a T-Wolf version. It has no `# timberpy:` marker
+  because students see it.
 - Ren'Py's self-updater is off: `launcher/game/timberpy_no_update.rpy`.
 - Lint: `scripts/lint.sh [project]`. Run on host: `scripts/run.sh`.
 
