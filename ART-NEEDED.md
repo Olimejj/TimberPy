@@ -20,3 +20,13 @@ Placeholders: `tutorial/game/images/twolf {happy,excited,thinking,oops}.svg`
 - [ ] A few simple backgrounds (classroom, forest, game-dev lab). Placeholder:
       `tutorial/game/images/bg forest.svg` (1280×720)
 - [ ] One or two example characters for students to practice with
+
+## Starter pack (students copy these into their games)
+Placeholders in `tutorial/game/starter_pack/`. Keep the file names (the
+lessons and examples use them); keep characters about 440×660 and
+backgrounds 1280×720.
+- [ ] Jordan (raccoon, blue hoodie): `jordan happy`, `jordan surprised`
+- [ ] Sam (owl, purple hoodie): `sam happy`, `sam annoyed`
+- [ ] Backgrounds: `bg classroom`, `bg cafeteria`, `bg hallway`, `bg forest`
+- [ ] Sounds (optional upgrade): `boop`, `ding`, `buzz`, `whoosh`, and a
+      looping song `lunch_break` (currently a 13-second chiptune)

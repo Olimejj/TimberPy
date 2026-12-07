@@ -3,7 +3,8 @@
 #
 # Examples named *_full.txt in tutorial/game/examples/ are whole script.rpy
 # files a student might copy. Each one is dropped into a fresh new game
-# (made from our gui/ template) and run through Ren'Py lint. Any problem
+# (made from our gui/ template, with the starter pack copied in) and run
+# through Ren'Py lint. Any problem
 # lint reports in script.rpy fails the check.
 #
 #   scripts/check-examples.sh
@@ -25,6 +26,11 @@ SAVES="$WORK/saves"
 GAME="$WORK/example_game"
 mkdir -p "$GAME/game"
 "$SDK_DIR/renpy.sh" "$SDK_DIR/launcher" generate_gui "$GAME" --start --template "$ROOT/gui" >/dev/null 2>&1
+
+# Students copy the starter pack into their game's images and audio folders
+# (Lesson 7), so examples can use those pictures and sounds.
+cp "$ROOT"/tutorial/game/starter_pack/images/* "$GAME/game/images/"
+cp "$ROOT"/tutorial/game/starter_pack/audio/* "$GAME/game/audio/"
 
 status=0
 for ex in "$ROOT"/tutorial/game/examples/*_full.txt; do

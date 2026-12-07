@@ -30,6 +30,9 @@ init python:
         """Mark a lesson as finished (shows a check on the lesson list)."""
         persistent.lessons_done = set(persistent.lessons_done) | {label}
 
+    def all_lessons_done():
+        return all(lbl in persistent.lessons_done for lbl, title, what in LESSONS)
+
 ################################################################################
 # Code examples
 ################################################################################
@@ -243,8 +246,9 @@ screen code_card(code, caption=None):
 
 
 ## The "Your turn!" checklist. Returns True when the student is done, or
-## False to hear the explanation again.
-screen your_turn(steps, tip=None):
+## False to hear the explanation again. extra_button is an optional
+## (label, action) pair, such as STARTER_PACK_BUTTON.
+screen your_turn(steps, tip=None, extra_button=None):
     modal True
     zorder 20
 
@@ -271,6 +275,8 @@ screen your_turn(steps, tip=None):
             spacing 16
             textbutton _("I did it!") style "tut_button" action Return(True)
             textbutton _("Explain it again") style "tut_quiet_button" action Return(False)
+            if extra_button:
+                textbutton extra_button[0] style "tut_quiet_button" action extra_button[1]
 
 ################################################################################
 # Lint check: every example(...) used in the lessons must have a file in
