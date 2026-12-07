@@ -11,7 +11,7 @@ replaced or added. The full upstream license text is in `LICENSE-renpy.txt`
 | Ren'Py engine, launcher code, `gui/` template | MIT | Some engine parts are LGPL. Ren'Py-made games must be distributed in a way that meets the LGPL (shipping the SDK unchanged does). |
 | Files Ren'Py generates for a new project (`game/gui.rpy`, `options.rpy`, `screens.rpy`, `script.rpy`, `game/gui` images) | CC0 | Students can license their games however they like. |
 | Bundled libraries (SDL3, FFmpeg, Python, etc.) | Various: LGPL, Zlib, BSD, Apache 2.0, PSF | Listed in `LICENSE-renpy.txt`. We don't change them. |
-| Launcher fonts: Roboto | Apache 2.0 | `launcher/game/fonts/` |
+| Launcher fonts: Roboto | Apache 2.0 | `launcher/game/fonts/`. Still in the repo but no longer used by our themes (Custom theme aside). |
 | SDK fonts: Source Han Sans, Vazirmatn, DejaVu, Quicksand, OpenDyslexic, Twemoji | OFL 1.1 / Bitstream Vera / CC-BY 4.0 | In the SDK (`sdk-fonts/`, `renpy/common/`); not copied into this repo. |
 
 ## Replaced or not used
@@ -25,5 +25,6 @@ replaced or added. The full upstream license text is in `LICENSE-renpy.txt`
 
 | File | License | Author |
 |---|---|---|
+| `launcher/game/fonts/AtkinsonHyperlegible-*.ttf` | SIL OFL 1.1 (`AtkinsonHyperlegible-OFL.txt`) | Braille Institute of America; from github.com/google/fonts |
 | `launcher/game/timberpy_brand.rpy`, `scripts/` | TBD (MIT suggested, matching Ren'Py) | timberpy project |
 | T-Wolf character and art | TBD: school mascot; confirm the school's terms before distributing | |
