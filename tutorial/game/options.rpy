@@ -12,7 +12,7 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("timberpy Tutorial")  # Read before init code runs, so it cannot use TIMBERPY_NAME. Update on rename.
+define config.name = _("TimberPy Tutorial")  # Read before init code runs, so it cannot use TIMBERPY_NAME. Update on rename.
 
 
 ## Determines if the title given above is shown on the main menu screen. Set

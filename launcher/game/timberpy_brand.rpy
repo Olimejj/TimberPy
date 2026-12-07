@@ -7,4 +7,7 @@
 # launcher's own options.rpy (init -1), so the constant is ready there.
 
 init -10 python:
-    TIMBERPY_NAME = "timberpy"
+    TIMBERPY_NAME = "TimberPy"
+
+    # Show "Support the original project" (Ren'Py's sponsor page) on About.
+    TIMBERPY_SHOW_SUPPORT_LINK = True

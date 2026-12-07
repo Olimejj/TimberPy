@@ -21,7 +21,9 @@
 
 screen about:
 
-    $ version = renpy.version()
+    # timberpy: About screen rewritten to lead with TimberPy and credit Ren'Py.
+    # Upstream showed the Ren'Py logo and version here.
+    $ engine_version = renpy.version_only.rsplit(".", 1)[0]
 
     frame:
         style_group "l"
@@ -32,15 +34,18 @@ screen about:
 
             has vbox xfill True
 
-            add "images/logo.png" xalign 0.5 yoffset -5
+            null height 10
 
-            null height 15
-
-            # timberpy: show our name, and credit Ren'Py with its version.
-            text "[TIMBERPY_NAME!q]" xalign 0.5 bold True size 30
-            text _("Built on [version!q]") xalign 0.5
+            text "[TIMBERPY_NAME!q]" xalign 0.5 bold True size 40
 
             null height 20
+
+            text _("[TIMBERPY_NAME!q] is a classroom reskin of Ren'Py [engine_version!q], the open-source visual novel engine. Thank you to its creators and contributors.") xalign 0.5 text_align 0.5 xmaximum 600
+
+            null height 20
+
+            if TIMBERPY_SHOW_SUPPORT_LINK:
+                textbutton _("Support the original project") action OpenURL(interface.get_sponsor_url()) xalign 0.5
 
             textbutton _("View license") action interface.OpenLicense() xalign 0.5
 

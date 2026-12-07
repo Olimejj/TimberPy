@@ -2,7 +2,8 @@
 
 A reskin of the open-source visual novel engine **Ren'Py**, made friendlier
 for **high school students** in game development classes. The name is
-**timberpy** (it was "timpy" at first). Keep it easy to rename anyway: one
+**TimberPy** (written "timberpy" in file and folder names; it was "timpy" at
+first). Keep it easy to rename anyway: one
 constant or config value, not scattered through the code.
 
 ## Goals
@@ -89,6 +90,9 @@ constant or config value, not scattered through the code.
   `tutorial/game/images/`.
 - The game can't be *run* headless in the container (it waits for a
   display); only lint works. Screens must be checked by eye on the host.
+- Launcher presents itself as TimberPy: `timberpy_links.rpy` turns on
+  Ren'Py's `NO_LAUNCHER_LINKS` (hides website/sponsor links; Documentation
+  opens bundled docs). Ren'Py is credited on About (`about.rpy`, marked).
 - Ren'Py's self-updater is off: `launcher/game/timberpy_no_update.rpy`.
 - Lint: `scripts/lint.sh [project]`. Run on host: `scripts/run.sh`.
 
@@ -122,3 +126,8 @@ Record decisions here as they're made (date, decision, why).
   schoolers**, never romantic ("lovey-dovey"). The upstream demo "The
   Question" (a romance) will be replaced by our own example game as well as
   the tutorial.
+- 2026-12-07: display name is spelled **TimberPy**. The launcher identifies
+  itself as TimberPy: footer is Documentation / About TimberPy / settings /
+  quit; no Ren'Py website or sponsor links there. About credits Ren'Py with
+  a thank-you line and an optional "Support the original project" link.
+  (Requested by the teacher via the Codex review; approved by the teacher.)

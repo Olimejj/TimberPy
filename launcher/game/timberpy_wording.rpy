@@ -215,3 +215,38 @@ translate None strings:
 
     old "To build iOS packages, please download renios, unzip it, and place it into the Ren'Py directory. Then restart the Ren'Py launcher."
     new "To build iOS packages, please download renios, unzip it, and place it into the [TIMBERPY_NAME] folder. Then restart [TIMBERPY_NAME]."
+
+    # Footer and About ########################################################
+    # The footer is: Documentation, About TimberPy, settings, quit.
+    # (The Ren'Py Website and sponsor links are hidden by timberpy_links.rpy.)
+
+    old "[interface.version]"
+    new "About [TIMBERPY_NAME]"
+
+    old "preferences"
+    new "settings"
+
+    old "Information about creating a custom theme can be found {a=[skins_url]}in the Ren'Py Documentation{/a}."
+    new "{a=[skins_url]}Learn how to create a custom theme{/a}"
+
+    # Code editor choices ####################################################
+    # Keep the extension id (renpy.language-renpy): students need it to
+    # install script support.
+
+    old "A modern editor with many extensions including advanced Ren'Py integration."
+    new "A code editor with dialogue highlighting and script editing tools."
+
+    old "A modern editor with many extensions including advanced Ren'Py integration.\n{a=jump:reinstall_vscode}Upgrade Visual Studio Code to the latest version.{/a}"
+    new "A code editor with dialogue highlighting and script editing tools.\n{a=jump:reinstall_vscode}Upgrade Visual Studio Code to the latest version.{/a}"
+
+    old "Uses a copy of Visual Studio Code that you have installed outside of Ren'Py. It's recommended you install the renpy.language-renpy extension to add support for Ren'Py files."
+    new "Uses Visual Studio Code if it's already installed on this computer. Install the renpy.language-renpy extension so it understands your game's script files."
+
+    old "Uses a copy of VSCodium that you have installed outside of Ren'Py. It's recommended you install the renpy.language-renpy extension to add support for Ren'Py files."
+    new "Uses VSCodium if it's already installed on this computer. Install the renpy.language-renpy extension so it understands your game's script files."
+
+    old "Invokes the editor your operating system has associated with .rpy files."
+    new "Opens script files with your computer's default program for .rpy files."
+
+    old "You are using an old version of the Ren'Py Language support for Visual Studio Code. Would you like to upgrade?"
+    new "Your Visual Studio Code script support is out of date. Would you like to upgrade it?"

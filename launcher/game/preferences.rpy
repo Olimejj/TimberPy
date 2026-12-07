@@ -260,7 +260,9 @@ screen preferences():
                             if interface.local_doc_exists:
                                 textbutton _("Prefer the web documentation") style "l_checkbox" action ToggleField(persistent, "use_web_doc")
 
-                            textbutton _("Sponsor message") style "l_checkbox" action ToggleField(persistent, "sponsor_message")
+                            # timberpy: hide the sponsor checkbox when launcher links are off (see timberpy_links.rpy).
+                            if not interface.NO_LAUNCHER_LINKS:
+                                textbutton _("Sponsor message") style "l_checkbox" action ToggleField(persistent, "sponsor_message")
 
                             textbutton _("Restore window position") style "l_checkbox" action Preference("restore window position", "toggle")
 

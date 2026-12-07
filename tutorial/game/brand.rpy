@@ -8,5 +8,5 @@
 # before any init code runs, so it can't use this constant.
 
 init -10 python:
-    TIMBERPY_NAME = "timberpy"
+    TIMBERPY_NAME = "TimberPy"
     TWOLF_NAME = "T-Wolf"
