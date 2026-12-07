@@ -104,3 +104,9 @@ Record decisions here as they're made (date, decision, why).
 - 2026-12-07: Ren'Py's built-in updater is disabled; it would replace the
   timberpy launcher with upstream. Students update by getting a new timberpy
   download.
+- 2026-12-07: tone and theme. The goal is a **Timber Wolf themed reskin**,
+  not a rewrite; the teacher likes Ren'Py. Remove the anime / romance feel:
+  the tutorial and the example demo should be **funny and relevant to high
+  schoolers**, never romantic ("lovey-dovey"). The upstream demo "The
+  Question" (a romance) will be replaced by our own example game as well as
+  the tutorial.
