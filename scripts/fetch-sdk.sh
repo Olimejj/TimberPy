@@ -45,7 +45,11 @@ fi
 for name in "${OVERLAY[@]}"; do
     target="$SDK_DIR/$name"
     if [ -e "$target" ] && [ ! -L "$target" ]; then
-        mv "$target" "$target.upstream"
+        # Keep the SDK's own copy out of the way (never inside an older backup).
+        backup="$target.upstream"
+        [ -e "$backup" ] && backup="$target.old-$(date +%Y%m%d%H%M%S)"
+        mv "$target" "$backup"
+        echo "Moved the SDK's $name to $(basename "$backup")"
     fi
     ln -sfn "../../$name" "$target"
     echo "Linked $name -> repo"
