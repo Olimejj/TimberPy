@@ -36,7 +36,9 @@ screen about:
 
             null height 15
 
-            text _("[version!q]") xalign 0.5 bold True
+            # timberpy: show our name, and credit Ren'Py with its version.
+            text "[TIMBERPY_NAME!q]" xalign 0.5 bold True size 30
+            text _("Built on [version!q]") xalign 0.5
 
             null height 20
 

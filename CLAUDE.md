@@ -58,6 +58,21 @@ constant or config value, not scattered through the code.
 - Original art isn't available yet. Use simple placeholders and keep a list
   of art that's needed.
 
+## Repo layout (where our changes live)
+
+- Branch `upstream`: untouched copies of the Ren'Py SDK folders we modify
+  (`launcher/`, `gui/`) plus `LICENSE-renpy.txt`. See `UPSTREAM.md`.
+- Branch `main`: our work, merged on top of `upstream`.
+- Our own files: `launcher/game/timberpy_*.rpy`, `scripts/`, `tutorial/`
+  (to come), and the docs at the repo root.
+- Edits to upstream files are marked with a `# timberpy:` comment, so
+  `git diff upstream main` and grep both show them.
+- The product name lives in `launcher/game/timberpy_brand.rpy`
+  (`TIMBERPY_NAME`).
+- The SDK itself is not committed: `scripts/fetch-sdk.sh` downloads the pinned
+  version into `vendor/` (gitignored) and symlinks our folders into it.
+- Lint: `scripts/lint.sh [project]`. Run on host: `scripts/run.sh`.
+
 ## Decisions log
 
 Record decisions here as they're made (date, decision, why).
@@ -71,3 +86,7 @@ Record decisions here as they're made (date, decision, why).
   name in one constant).
 - 2026-12-07: platforms: the teacher tests on **Linux and macOS**; students
   use **Windows**. Scripts and instructions must work on all three.
+
+- 2026-12-07: build on the prebuilt Ren'Py 8.6.2 SDK (runs on Windows, macOS
+  and Linux without compiling) rather than GitHub source. Pristine upstream
+  files are kept on the `upstream` branch for merging updates.
