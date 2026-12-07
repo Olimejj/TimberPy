@@ -24,7 +24,10 @@ label lesson_1_explain:
     t happy "See? No name on that one. That's the narrator talking."
     t "Your lines go under {b}label start:{/b}. That's where every game begins."
 
-    show screen code_card(example("l1_full"), _("script.rpy"))
+    show screen code_card(example("l1_full"), _("A whole script.rpy"))
+
+    t "Keep the {b}define{/b} line at the top. It's what tells the game that {b}t{/b} means me."
+    t "Delete it, and the game has no idea who {b}t{/b} is. Rude. We'll make our own characters in Lesson 2."
 
     t "See how the lines under {b}label start:{/b} are pushed in with 4 spaces? That's called {i}indenting{/i}."
     t oops "The game is {i}very{/i} picky about it. Forget the spaces and it gets upset."
@@ -42,7 +45,7 @@ label lesson_1_explain:
         _("Under Edit File, click script.rpy. It opens in your code editor. (If it asks you to pick an editor, ask your teacher which one.)"),
         _("Change my lines into the start of {i}your{/i} story. Write at least 3 lines, and make one of them a narrator line."),
         _("Save the file: Ctrl+S (or Cmd+S on a Mac)."),
-        _("Click Play My Game and watch your lines show up."),
+        _("Click Play My Game, then click Start in your game, and watch your lines show up."),
         ], tip=_("Pro tip: if your game is already running, press Shift+R in the game window to reload your changes."))
 
     if not _return:

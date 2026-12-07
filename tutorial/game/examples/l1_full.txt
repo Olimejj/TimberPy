@@ -1,3 +1,5 @@
+define t = Character("T-Wolf", color="#f5a524")
+
 label start:
 
     "It was a normal Tuesday. Then the vending machine ate my dollar."

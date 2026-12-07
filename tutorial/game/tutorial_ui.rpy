@@ -8,7 +8,7 @@
 # Each lesson: (label, title, what it teaches). A lesson whose label doesn't
 # exist yet shows as "Coming soon".
 define LESSONS = [
-    ("lesson_0", _("Meet T-Wolf"), _("How this works, and making your first game")),
+    ("lesson_0", _("Meet [TWOLF_NAME]"), _("How this works, and making your first game")),
     ("lesson_1", _("Say Something"), _("Dialogue and the narrator")),
     ("lesson_2", _("Who's Talking?"), _("Making your own characters")),
     ("lesson_3", _("Oops! Fixing Mistakes"), _("Reading errors and Check for Mistakes")),
@@ -145,46 +145,62 @@ style code_copy_text is tut_button_text:
 # Screens
 ################################################################################
 
-## The lesson list. Returns the label of the chosen lesson, or "quit".
+## The lesson list. Returns the label of the chosen lesson.
+##
+## One line per lesson, inside a scrolling area so the list can grow without
+## pushing Quit off the screen. Hovering a lesson shows what it teaches.
 screen lesson_hub():
+
+    default about = _("Pick a lesson. Start at the top if you're new!")
 
     add "bg forest"
     add "twolf happy" at twolf_spot
 
     frame:
         style "tut_panel"
-        ymaximum 640
+        ypos 30
+        ysize 660
 
-        has vbox spacing 8
+        fixed:
 
-        text _("Learn with [TWOLF_NAME]") style "tut_title"
-        text _("Pick a lesson. Start at the top if you're new!") style "tut_small"
-        null height 8
+            vbox:
+                spacing 10
 
-        for number, (lbl, title, about) in enumerate(LESSONS):
-            $ ready = renpy.has_label(lbl)
-            $ done = lbl in persistent.lessons_done
+                text _("Learn with [TWOLF_NAME]") style "tut_title"
+                text about style "tut_small" ysize 52
 
-            button:
-                style "tut_button"
-                xfill True
-                padding (16, 6)
-                action (Return(lbl) if ready else None)
-                sensitive ready
+                viewport:
+                    ysize 430
+                    mousewheel True
+                    draggable True
+                    scrollbars "vertical"
+                    side_spacing 8
 
-                has hbox spacing 14 yalign 0.5
-                text "[number]" style "tut_button_text" min_width 34
-                vbox:
-                    text title style "tut_button_text" size 22
-                    if ready:
-                        text about style "tut_button_text" size 16 color "#d5e6dc"
-                    else:
-                        text _("Coming soon") style "tut_button_text" size 16
-                if done:
-                    text _("Done!") style "tut_button_text" size 18 color "#f5a524" yalign 0.5
+                    vbox:
+                        spacing 4
 
-        null height 6
-        textbutton _("Quit") style "tut_quiet_button" action Quit(confirm=False)
+                        for number, (lbl, title, what) in enumerate(LESSONS):
+                            $ ready = renpy.has_label(lbl)
+                            $ done = lbl in persistent.lessons_done
+
+                            button:
+                                style "tut_button"
+                                xfill True
+                                padding (14, 5)
+                                action (Return(lbl) if ready else None)
+                                sensitive ready
+                                hovered SetScreenVariable("about", what if ready else _("Coming soon!"))
+
+                                hbox:
+                                    spacing 12
+                                    text "[number]" style "tut_button_text" size 22 min_width 30
+                                    text title style "tut_button_text" size 22 xsize 470
+                                    if done:
+                                        text _("Done!") style "tut_button_text" size 18 color "#f5a524" yalign 0.5
+                                    elif not ready:
+                                        text _("Soon") style "tut_button_text" size 18 yalign 0.5
+
+            textbutton _("Quit") style "tut_quiet_button" action Quit(confirm=False) yalign 1.0
 
 
 ## Shows example code in the top-left corner, next to T-Wolf.
