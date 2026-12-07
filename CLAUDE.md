@@ -71,6 +71,12 @@ constant or config value, not scattered through the code.
   (`TIMBERPY_NAME`).
 - The SDK itself is not committed: `scripts/fetch-sdk.sh` downloads the pinned
   version into `vendor/` (gitignored) and symlinks our folders into it.
+- Launcher colors and fonts: `launcher/game/timberpy_theme.rpy` (runs right
+  after upstream `style.rpy` and replaces its Default and Dark colors).
+- Launcher wording: `launcher/game/timberpy_wording.rpy`, which uses a
+  `translate None strings:` block to replace upstream English text without
+  editing the screens. Run `scripts/check-wording.py` after changing it or
+  merging a Ren'Py update; an `old` string that doesn't match does nothing.
 - Lint: `scripts/lint.sh [project]`. Run on host: `scripts/run.sh`.
 
 ## Decisions log
@@ -90,3 +96,7 @@ Record decisions here as they're made (date, decision, why).
 - 2026-12-07: build on the prebuilt Ren'Py 8.6.2 SDK (runs on Windows, macOS
   and Linux without compiling) rather than GitHub source. Pristine upstream
   files are kept on the `upstream` branch for merging updates.
+- 2026-12-07: launcher wording changes go through Ren'Py's translation
+  system (`translate None strings`) rather than editing upstream screens,
+  so upstream updates merge cleanly. Ren'Py terms students will learn
+  (labels, screens, file names) are kept.
