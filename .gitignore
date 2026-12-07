@@ -1,0 +1,8 @@
+# Compiled Ren'Py scripts and caches (regenerated on run)
+*.rpyc
+*.rpymc
+**/game/cache/
+**/game/saves/
+# Downloaded Ren'Py SDK (see scripts/fetch-sdk.sh)
+/vendor/
+/dist/
