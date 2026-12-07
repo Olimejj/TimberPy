@@ -1,0 +1,9 @@
+label start:
+
+    "It was a normal Tuesday. Then the vending machine ate my dollar."
+
+    t "Classic vending machine."
+
+    t "Want me to bite it? I'm a wolf. It's kind of my thing."
+
+    return

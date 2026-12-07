@@ -80,6 +80,15 @@ constant or config value, not scattered through the code.
 - `gui/game/script.rpy` (the starter script copied into every new game) is
   fully replaced with a T-Wolf version. It has no `# timberpy:` marker
   because students see it.
+- Tutorial: `tutorial/` is our own Ren'Py project (linked into the SDK by
+  `fetch-sdk.sh`; the launcher finds it by the folder name). Lessons are
+  `lesson_NN.rpy`; example code shown on screen lives in `game/examples/`
+  (a lint hook checks each one exists). UI in `tutorial_ui.rpy`. Names in
+  `brand.rpy`, plus `config.name` in `options.rpy`.
+- Placeholder art: `scripts/make-placeholders.py` writes SVGs into
+  `tutorial/game/images/`.
+- The game can't be *run* headless in the container (it waits for a
+  display); only lint works. Screens must be checked by eye on the host.
 - Ren'Py's self-updater is off: `launcher/game/timberpy_no_update.rpy`.
 - Lint: `scripts/lint.sh [project]`. Run on host: `scripts/run.sh`.
 
