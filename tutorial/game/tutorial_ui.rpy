@@ -121,11 +121,13 @@ style tut_quiet_button_text is tut_button_text
 
 style code_frame is frame:
     background Frame(Fixed(Solid("#0b100d"), Solid("#f5a524", xsize=6)), 8, 8)
-    padding (32, 20, 24, 20)
+    padding (30, 14, 16, 14)
     xpos 50
-    ypos 40
-    xmaximum 760
-    ymaximum 470
+    ypos 24
+    # A fixed size, so the card never reaches the dialogue box (which starts
+    # at y=535 on this 720-pixel-tall screen). Long code scrolls inside.
+    xsize 760
+    ysize 492
 
 style code_caption is text:
     font "fonts/AtkinsonHyperlegible-Bold.ttf"
@@ -134,7 +136,7 @@ style code_caption is text:
 
 style code_text is text:
     font "fonts/AtkinsonHyperlegibleMono.ttf"
-    size 24
+    size 22
     color "#e6ede9"
 
 style code_copy is tut_quiet_button:
@@ -206,20 +208,32 @@ screen lesson_hub():
 
 
 ## Shows example code in the top-left corner, next to T-Wolf.
+##
+## The card has a fixed size (style code_frame) so it never covers the
+## dialogue. The caption and Copy button stay at the top; the code scrolls
+## (mouse wheel, drag, or the scrollbar) when it's too long to fit.
 screen code_card(code, caption=None):
     zorder 10
 
     frame:
         style "code_frame"
 
-        has vbox spacing 12
+        vbox:
+            spacing 10
 
-        if caption:
-            text caption style "code_caption"
+            fixed:
+                ysize 40
+                text (caption or "") style "code_caption" yalign 0.5
+                textbutton _("Copy code") style "code_copy" action CopyToClipboard(code) xalign 1.0 yalign 0.5
 
-        text code_markup(code) style "code_text"
+            viewport:
+                ysize 412
+                mousewheel True
+                draggable True
+                scrollbars "vertical"
+                side_spacing 10
 
-        textbutton _("Copy code") style "code_copy" action CopyToClipboard(code)
+                text code_markup(code) style "code_text"
 
 
 ## The "Your turn!" checklist. Returns True when the student is done, or

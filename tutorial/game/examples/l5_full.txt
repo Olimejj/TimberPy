@@ -10,7 +10,12 @@ init python:
 
     def beats(a, b):
         """True if move a beats move b."""
-        return (a, b) in [("rock", "scissors"), ("paper", "rock"), ("scissors", "paper")]
+        wins_against = {
+            "rock": "scissors",
+            "paper": "rock",
+            "scissors": "paper",
+        }
+        return wins_against[a] == b
 
     def play_round(you):
         """Play one round. Updates the score and returns what T-Wolf says."""
