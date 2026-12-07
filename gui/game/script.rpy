@@ -14,7 +14,7 @@ label start:
 
     t "Hey, it works! You just made a brand-new game."
 
-    t "Right now it's mostly me and a gray box. Let's fix that."
+    t "Right now it's just me, talking on a black screen. Let's fix that."
 
     # A line with no character in front is the narrator.
 
