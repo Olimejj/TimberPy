@@ -122,10 +122,12 @@ screen bottom_info:
                     spacing INDENT
                     textbutton _("Documentation") style "l_link" action interface.OpenDocumentation()
 
-                    if not interface.NO_LAUNCHER_LINKS:
+                    # timberpy: also hidden by TIMBERPY_HIDE_RENPY_LINKS (timberpy_brand.rpy).
+                    if not interface.NO_LAUNCHER_LINKS and not TIMBERPY_HIDE_RENPY_LINKS:
                         textbutton _("Ren'Py Website") style "l_link" action OpenURL(interface.RENPY_URL)
 
-                    textbutton _("[interface.version]") style "l_link" action Jump("about")
+                    # timberpy: was _("[interface.version]"); the version is on the About screen.
+                    textbutton _("About [TIMBERPY_NAME]") style "l_link" action Jump("about")
 
                 hbox:
                     spacing INDENT
@@ -140,7 +142,8 @@ screen bottom_info:
                     textbutton _("preferences") id "pref_btn" style "l_link" action Jump("preferences")
                     textbutton _("quit") id "quit_btn" style "l_link" action Quit(confirm=False)
 
-            if persistent.sponsor_message and not interface.NO_LAUNCHER_LINKS:
+            # timberpy: also hidden by TIMBERPY_HIDE_RENPY_LINKS (timberpy_brand.rpy).
+            if persistent.sponsor_message and not interface.NO_LAUNCHER_LINKS and not TIMBERPY_HIDE_RENPY_LINKS:
 
                 textbutton _("Ren'Py Sponsor Information"):
                     style "l_link"

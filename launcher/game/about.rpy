@@ -44,7 +44,8 @@ screen about:
 
             null height 20
 
-            if TIMBERPY_SHOW_SUPPORT_LINK:
+            # Hidden on installs with Ren'Py's no_launcher_links.txt opt-out.
+            if TIMBERPY_SHOW_SUPPORT_LINK and not interface.NO_LAUNCHER_LINKS:
                 textbutton _("Support the original project") action OpenURL(interface.get_sponsor_url()) xalign 0.5
 
             textbutton _("View license") action interface.OpenLicense() xalign 0.5

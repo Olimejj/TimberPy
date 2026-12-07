@@ -91,11 +91,16 @@ constant or config value, not scattered through the code.
   examples.
 - Placeholder art: `scripts/make-placeholders.py` writes SVGs into
   `tutorial/game/images/`.
+- When deleting an `.rpy` file, also delete its `.rpyc`: Ren'Py still loads
+  a compiled file whose source is gone.
 - The game can't be *run* headless in the container (it waits for a
   display); only lint works. Screens must be checked by eye on the host.
-- Launcher presents itself as TimberPy: `timberpy_links.rpy` turns on
-  Ren'Py's `NO_LAUNCHER_LINKS` (hides website/sponsor links; Documentation
-  opens bundled docs). Ren'Py is credited on About (`about.rpy`, marked).
+- Launcher presents itself as TimberPy: `TIMBERPY_HIDE_RENPY_LINKS` (in
+  `timberpy_brand.rpy`) hides the Ren'Py website/sponsor footer links via
+  marked edits in `interface.rpy` and `preferences.rpy`; the footer's About
+  label is set in `interface.rpy`. Ren'Py's own `NO_LAUNCHER_LINKS` opt-out
+  and the web-docs preference keep working. Ren'Py is credited on About
+  (`about.rpy`, marked).
 - Ren'Py's self-updater is off: `launcher/game/timberpy_no_update.rpy`.
 - Lint: `scripts/lint.sh [project]`. Run on host: `scripts/run.sh`.
 

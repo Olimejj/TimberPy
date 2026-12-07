@@ -216,12 +216,10 @@ translate None strings:
     old "To build iOS packages, please download renios, unzip it, and place it into the Ren'Py directory. Then restart the Ren'Py launcher."
     new "To build iOS packages, please download renios, unzip it, and place it into the [TIMBERPY_NAME] folder. Then restart [TIMBERPY_NAME]."
 
-    # Footer and About ########################################################
-    # The footer is: Documentation, About TimberPy, settings, quit.
-    # (The Ren'Py Website and sponsor links are hidden by timberpy_links.rpy.)
-
-    old "[interface.version]"
-    new "About [TIMBERPY_NAME]"
+    # Footer ##################################################################
+    # The footer is: Documentation, About TimberPy, settings, quit. The About
+    # label and hidden Ren'Py links are set in interface.rpy and
+    # timberpy_brand.rpy, not here.
 
     old "preferences"
     new "settings"

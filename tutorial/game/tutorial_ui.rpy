@@ -124,10 +124,9 @@ style code_frame is frame:
     padding (30, 14, 16, 14)
     xpos 50
     ypos 24
-    # A fixed size, so the card never reaches the dialogue box (which starts
-    # at y=535 on this 720-pixel-tall screen). Long code scrolls inside.
     xsize 760
-    ysize 492
+    # The height is set in the code_card screen, from the space left above
+    # the dialogue box, so the card never covers it. Long code scrolls inside.
 
 style code_caption is text:
     font "fonts/AtkinsonHyperlegible-Bold.ttf"
@@ -215,8 +214,15 @@ screen lesson_hub():
 screen code_card(code, caption=None):
     zorder 10
 
+    # Fit between the top of the screen and the dialogue box, with a gap.
+    # gui.textbox_height is larger on small (phone) screens.
+    $ card_height = config.screen_height - gui.textbox_height - 24 - 19
+    # Minus padding (28), the caption row (40), and spacing (10).
+    $ code_height = card_height - 78
+
     frame:
         style "code_frame"
+        ysize card_height
 
         vbox:
             spacing 10
@@ -227,7 +233,7 @@ screen code_card(code, caption=None):
                 textbutton _("Copy code") style "code_copy" action CopyToClipboard(code) xalign 1.0 yalign 0.5
 
             viewport:
-                ysize 412
+                ysize code_height
                 mousewheel True
                 draggable True
                 scrollbars "vertical"
