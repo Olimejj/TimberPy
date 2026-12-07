@@ -77,6 +77,7 @@ constant or config value, not scattered through the code.
   `translate None strings:` block to replace upstream English text without
   editing the screens. Run `scripts/check-wording.py` after changing it or
   merging a Ren'Py update; an `old` string that doesn't match does nothing.
+- Ren'Py's self-updater is off: `launcher/game/timberpy_no_update.rpy`.
 - Lint: `scripts/lint.sh [project]`. Run on host: `scripts/run.sh`.
 
 ## Decisions log
@@ -100,3 +101,6 @@ Record decisions here as they're made (date, decision, why).
   system (`translate None strings`) rather than editing upstream screens,
   so upstream updates merge cleanly. Ren'Py terms students will learn
   (labels, screens, file names) are kept.
+- 2026-12-07: Ren'Py's built-in updater is disabled; it would replace the
+  timberpy launcher with upstream. Students update by getting a new timberpy
+  download.
