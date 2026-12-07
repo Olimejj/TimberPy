@@ -86,7 +86,6 @@ Record decisions here as they're made (date, decision, why).
   name in one constant).
 - 2026-12-07: platforms: the teacher tests on **Linux and macOS**; students
   use **Windows**. Scripts and instructions must work on all three.
-
 - 2026-12-07: build on the prebuilt Ren'Py 8.6.2 SDK (runs on Windows, macOS
   and Linux without compiling) rather than GitHub source. Pristine upstream
   files are kept on the `upstream` branch for merging updates.
