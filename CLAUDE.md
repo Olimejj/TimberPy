@@ -86,6 +86,9 @@ constant or config value, not scattered through the code.
   `lesson_NN.rpy`; example code shown on screen lives in `game/examples/`
   (a lint hook checks each one exists). UI in `tutorial_ui.rpy`. Names in
   `brand.rpy`, plus `config.name` in `options.rpy`.
+- `scripts/check-examples.sh` lints every complete example
+  (`examples/*_full.txt`) inside a fresh new game. Run it after editing
+  examples.
 - Placeholder art: `scripts/make-placeholders.py` writes SVGs into
   `tutorial/game/images/`.
 - The game can't be *run* headless in the container (it waits for a
@@ -131,3 +134,9 @@ Record decisions here as they're made (date, decision, why).
   quit; no Ren'Py website or sponsor links there. About credits Ren'Py with
   a thank-you line and an optional "Support the original project" link.
   (Requested by the teacher via the Codex review; approved by the teacher.)
+- 2026-12-07: students are mostly Python programmers, so the tutorial gets
+  to Python early. Lesson order: 0 Meet T-Wolf, 1 Say Something, 2 Who's
+  Talking?, 3 Make a Choice, 4 Python in Your Story, 5 Python Power Tools
+  (blocks, functions, renpy.random, a mini-game), then 6 Oops! Fixing
+  Mistakes, 7 Set the Scene, 8 Lights Camera Action, 9 Sound On, 10 Make
+  It Yours, 11 Share It.

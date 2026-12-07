@@ -1,0 +1,9 @@
+define u = Character("Unknown Number", color="#8a9a91")
+
+label start:
+
+    u "hey is this the group chat"
+
+    u "for the science project"
+
+    u "also who is this"

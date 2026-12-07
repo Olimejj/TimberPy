@@ -1,0 +1,9 @@
+define p = Character("[player_name]", color="#7fc8f8")
+
+default player_name = "Alex"
+
+label start:
+
+    $ player_name = renpy.input("What's your name?").strip() or "Alex"
+
+    p "Hi, I'm [player_name]!"

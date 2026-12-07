@@ -1,0 +1,6 @@
+    if money >= 3:
+        t "You can still afford pizza."
+    elif money > 0:
+        t "Cookie budget only."
+    else:
+        t "You're broke. Ask a friend for a fry."

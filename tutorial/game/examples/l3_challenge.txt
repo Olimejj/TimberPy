@@ -1,0 +1,11 @@
+label wake_up:
+
+    "Your alarm goes off."
+
+    menu:
+        "Get up":
+            jump school
+
+        "Snooze":
+            "Five more minutes..."
+            jump wake_up

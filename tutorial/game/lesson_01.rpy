@@ -31,7 +31,7 @@ label lesson_1_explain:
 
     t "See how the lines under {b}label start:{/b} are pushed in with 4 spaces? That's called {i}indenting{/i}."
     t oops "The game is {i}very{/i} picky about it. Forget the spaces and it gets upset."
-    t happy "Don't worry, in Lesson 3 we break things on purpose and fix them."
+    t happy "Don't worry, in Lesson 6 we break things on purpose and fix them."
     t "Two more rules. Your words go inside \"double quotes\"..."
     t "...and apostrophes are fine inside them. It's fine. Totally fine."
     t "And {b}return{/b} at the end means \"the game is over.\""

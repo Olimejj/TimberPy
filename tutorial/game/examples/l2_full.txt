@@ -1,0 +1,19 @@
+define t = Character("T-Wolf", color="#f5a524")
+define j = Character("Jordan", color="#7fc8f8")
+define s = Character("Sam", color="#c9a7ff")
+
+label start:
+
+    "Group project day. Four people in the group. Two of them showed up."
+
+    j "Okay, so who's doing the slides?"
+
+    s "I thought YOU were doing the slides."
+
+    j "I thought Taylor was doing the slides."
+
+    "Taylor was not doing the slides. Taylor was at the dentist."
+
+    t "Classic group project."
+
+    return

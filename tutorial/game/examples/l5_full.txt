@@ -1,0 +1,51 @@
+define t = Character("T-Wolf", color="#f5a524")
+
+default wins = 0
+default losses = 0
+default message = ""
+
+init python:
+
+    MOVES = ["rock", "paper", "scissors"]
+
+    def beats(a, b):
+        """True if move a beats move b."""
+        return (a, b) in [("rock", "scissors"), ("paper", "rock"), ("scissors", "paper")]
+
+    def play_round(you):
+        """Play one round. Updates the score and returns what T-Wolf says."""
+        global wins, losses
+        wolf = renpy.random.choice(MOVES)
+        if beats(you, wolf):
+            wins += 1
+            return "I picked " + wolf + ". You win this one!"
+        elif beats(wolf, you):
+            losses += 1
+            return "I picked " + wolf + ". Ha! Wolf wins!"
+        else:
+            return "I picked " + wolf + " too. Tie!"
+
+label start:
+
+    t "Rock, paper, scissors. First to 3 wins."
+
+    while wins < 3 and losses < 3:
+
+        menu:
+            "Rock":
+                $ message = play_round("rock")
+
+            "Paper":
+                $ message = play_round("paper")
+
+            "Scissors":
+                $ message = play_round("scissors")
+
+        t "[message] Score: you [wins], me [losses]."
+
+    if wins == 3:
+        t "Okay, you win. Best of 99?"
+    else:
+        t "The wolf remains undefeated. Awoooo!"
+
+    return

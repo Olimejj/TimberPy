@@ -1,0 +1,30 @@
+define t = Character("T-Wolf", color="#f5a524")
+
+label start:
+
+    "It's 11 PM. Your history essay is due tomorrow. Your phone is almost dead."
+
+    menu:
+        "Plug in your phone and write the essay.":
+            jump essay
+
+        "Just one more video...":
+            jump one_more_video
+
+label essay:
+
+    "You write the whole essay. It's... honestly pretty good."
+
+    t "Look at you, being responsible."
+
+    return
+
+label one_more_video:
+
+    "It is now 3 AM. You know everything about how pencils are made."
+
+    t "Was it worth it?"
+
+    "Yes. Yes it was."
+
+    return

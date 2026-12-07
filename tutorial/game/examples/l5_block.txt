@@ -1,0 +1,6 @@
+    python:
+        snacks = ["chips", "pretzels", "a mystery granola bar"]
+        found = renpy.random.choice(snacks)
+        hunger -= 3
+
+    t "You dig through your backpack and find [found]."

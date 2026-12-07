@@ -11,14 +11,15 @@ define LESSONS = [
     ("lesson_0", _("Meet [TWOLF_NAME]"), _("How this works, and making your first game")),
     ("lesson_1", _("Say Something"), _("Dialogue and the narrator")),
     ("lesson_2", _("Who's Talking?"), _("Making your own characters")),
-    ("lesson_3", _("Oops! Fixing Mistakes"), _("Reading errors and Check for Mistakes")),
-    ("lesson_4", _("Set the Scene"), _("Backgrounds and character pictures")),
-    ("lesson_5", _("Make a Choice"), _("Menus, labels, and jumps")),
-    ("lesson_6", _("Remember That?"), _("Variables and if")),
-    ("lesson_7", _("Lights, Camera, Action"), _("Transitions and movement")),
-    ("lesson_8", _("Sound On"), _("Music and sound effects")),
-    ("lesson_9", _("Make It Yours"), _("Your game's title, colors, and fonts")),
-    ("lesson_10", _("Share It"), _("Packaging your game for friends")),
+    ("lesson_3", _("Make a Choice"), _("Menus, labels, and jumps")),
+    ("lesson_4", _("Python in Your Story"), _("Variables, $, if, and showing values with [[ ]")),
+    ("lesson_5", _("Python Power Tools"), _("Python blocks, functions, and random: build a mini-game")),
+    ("lesson_6", _("Oops! Fixing Mistakes"), _("Reading errors, Check for Mistakes, and the console")),
+    ("lesson_7", _("Set the Scene"), _("Backgrounds and character pictures")),
+    ("lesson_8", _("Lights, Camera, Action"), _("Transitions and movement")),
+    ("lesson_9", _("Sound On"), _("Music and sound effects")),
+    ("lesson_10", _("Make It Yours"), _("Your game's title, colors, and fonts")),
+    ("lesson_11", _("Share It"), _("Packaging your game for friends")),
 ]
 
 default persistent.lessons_done = set()
@@ -41,6 +42,7 @@ init python:
         "scene", "show", "hide", "with", "at", "if", "elif", "else", "play",
         "stop", "queue", "image", "transform", "python", "init", "screen",
         "pause", "voice", "and", "or", "not", "True", "False", "None",
+        "while", "pass", "def", "global", "for", "in", "import", "from",
     }
 
     CODE_COLORS = {

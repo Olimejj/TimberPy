@@ -1,0 +1,8 @@
+    menu:
+        "Raise your hand":
+            t "Bold move."
+
+        "Pretend to take notes":
+            t "Classic."
+
+    "Either way, the bell rings."

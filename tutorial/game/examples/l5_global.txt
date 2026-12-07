@@ -1,0 +1,7 @@
+default score = 0
+
+init python:
+
+    def add_points(points):
+        global score
+        score += points

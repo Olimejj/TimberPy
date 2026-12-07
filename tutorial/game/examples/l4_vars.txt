@@ -1,0 +1,9 @@
+default money = 5
+
+label start:
+
+    "You have $[money] for lunch."
+
+    $ money -= 3
+
+    "You bought pizza. Now you have $[money]."

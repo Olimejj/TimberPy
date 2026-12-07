@@ -1,0 +1,37 @@
+define t = Character("T-Wolf", color="#f5a524")
+define p = Character("[player_name]", color="#7fc8f8")
+
+default player_name = "Alex"
+default money = 5
+default hunger = 10
+
+label start:
+
+    $ player_name = renpy.input("What's your name?").strip() or "Alex"
+
+    p "I'm [player_name], and I have $[money] for lunch."
+
+    menu:
+        "What do you buy?"
+
+        "Pizza ($3)" if money >= 3:
+            $ money -= 3
+            $ hunger -= 6
+
+        "Cookie ($1)" if money >= 1:
+            $ money -= 1
+            $ hunger -= 2
+
+        "Nothing. Save the money.":
+            pass
+
+    t "You have $[money] left. Hunger level: [hunger]."
+
+    if hunger <= 4:
+        t "You're full and ready for math class. Well, ready-ish."
+    elif hunger <= 8:
+        t "Your stomach growls during the quiz. Everyone hears it."
+    else:
+        t "You're so hungry you try to eat your eraser. Don't."
+
+    return
