@@ -1,0 +1,5 @@
+label start:
+
+    t "Has anyone seen my homework?
+
+    t "I think the dog ate it."

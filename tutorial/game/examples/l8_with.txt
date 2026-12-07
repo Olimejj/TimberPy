@@ -1,0 +1,8 @@
+    scene bg classroom
+    with fade
+
+    show jordan happy
+    with dissolve
+
+    show jordan surprised
+    with vpunch

@@ -1,0 +1,5 @@
+## In gui.rpy:
+
+define gui.accent_color = '#f5a524'
+
+define gui.text_font = "DejaVuSans.ttf"

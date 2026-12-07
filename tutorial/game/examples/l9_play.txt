@@ -1,0 +1,5 @@
+    play music lunch_break
+
+    play sound ding
+
+    stop music fadeout 2.0

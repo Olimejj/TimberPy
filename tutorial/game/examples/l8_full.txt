@@ -1,0 +1,36 @@
+define t = Character("T-Wolf", color="#f5a524")
+define j = Character("Jordan", color="#7fc8f8", image="jordan")
+
+transform hop:
+    yoffset 0
+    easein 0.12 yoffset -60
+    easeout 0.12 yoffset 0
+
+transform slide_in:
+    xalign -0.5 yalign 1.0
+    linear 0.6 xalign 0.5
+
+label start:
+
+    scene bg classroom
+    with fade
+
+    show jordan happy at slide_in
+
+    j "Guess what? I got an A on the quiz!"
+
+    show jordan happy at hop
+
+    j "An A!"
+
+    show jordan surprised
+    with vpunch
+
+    j "Wait. That says A-minus."
+
+    scene bg cafeteria
+    with dissolve
+
+    "Lunch was a celebration anyway."
+
+    return

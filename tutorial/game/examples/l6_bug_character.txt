@@ -1,0 +1,7 @@
+define t = Character("T-Wolf", color="#f5a524")
+
+label start:
+
+    t "Hi, I'm T-Wolf."
+
+    j "And I'm Jordan!"

@@ -1,0 +1,24 @@
+define t = Character("T-Wolf", color="#f5a524")
+define j = Character("Jordan", color="#7fc8f8", image="jordan")
+define s = Character("Sam", color="#c9a7ff", image="sam")
+
+label start:
+
+    scene bg hallway
+
+    show jordan happy at left
+    show sam happy at right
+
+    j "Did you study for the quiz?"
+
+    s annoyed "There's a QUIZ?"
+
+    j surprised "...There's a quiz."
+
+    scene bg classroom
+
+    show sam annoyed
+
+    "The quiz was on chapter 7. Everyone had read chapter 6."
+
+    return

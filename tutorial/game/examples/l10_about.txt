@@ -1,0 +1,7 @@
+## In options.rpy:
+
+define gui.about = _p("""
+Made by Jordan and Sam for game development class.
+
+Music and sounds: the TimberPy starter pack.
+""")

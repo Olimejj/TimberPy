@@ -1,0 +1,5 @@
+## In options.rpy:
+
+define config.name = _("The Great Cafeteria Heist")
+
+define config.version = "1.0"

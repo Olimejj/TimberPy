@@ -1,0 +1,7 @@
+default money = 5
+
+label start:
+
+    $ money = money + 5
+
+    "You have $[money]."

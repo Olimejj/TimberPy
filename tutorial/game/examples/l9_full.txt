@@ -1,0 +1,27 @@
+define t = Character("T-Wolf", color="#f5a524")
+
+label start:
+
+    play music lunch_break fadein 1.0
+
+    scene bg cafeteria
+    with fade
+
+    "The lunch bell rings."
+
+    t "Pop quiz! What's 7 times 8?"
+
+    menu:
+        "56":
+            play sound ding
+            t "Correct! Have a cookie."
+
+        "54":
+            play sound buzz
+            t "So close. No cookie."
+
+    stop music fadeout 2.0
+
+    "The rest of lunch was very quiet."
+
+    return

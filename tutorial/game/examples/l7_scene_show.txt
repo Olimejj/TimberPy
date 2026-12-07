@@ -1,0 +1,11 @@
+    scene bg hallway
+
+    show jordan happy
+
+    "Jordan waves at you from across the hallway."
+
+    show jordan surprised
+
+    "Then Jordan remembers the quiz."
+
+    hide jordan

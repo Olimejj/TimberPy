@@ -1,0 +1,3 @@
+label start
+
+    t "Why won't this game start?"

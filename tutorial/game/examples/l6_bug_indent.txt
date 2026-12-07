@@ -1,0 +1,5 @@
+label start:
+
+    t "Line one."
+
+      t "Why am I pushed in further?"

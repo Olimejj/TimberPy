@@ -1,0 +1,5 @@
+## Put the font file (like Lexend-Regular.ttf) in your game folder, then:
+
+define gui.text_font = "Lexend-Regular.ttf"
+define gui.name_text_font = "Lexend-Regular.ttf"
+define gui.interface_text_font = "Lexend-Regular.ttf"

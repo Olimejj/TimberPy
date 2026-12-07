@@ -90,7 +90,10 @@ constant or config value, not scattered through the code.
   (`examples/*_full.txt`) inside a fresh new game. Run it after editing
   examples.
 - Placeholder art: `scripts/make-placeholders.py` writes SVGs into
-  `tutorial/game/images/`.
+  `tutorial/game/images/` (T-Wolf) and `tutorial/game/starter_pack/images/`.
+  `scripts/make-sounds.py` synthesizes `starter_pack/audio/`. The starter
+  pack is what students copy into their own games (Lessons 7 and 9); the
+  tutorial loads it under the same names (`starter_pack.rpy`).
 - When deleting an `.rpy` file, also delete its `.rpyc`: Ren'Py still loads
   a compiled file whose source is gone.
 - The game can't be *run* headless in the container (it waits for a
@@ -145,3 +148,7 @@ Record decisions here as they're made (date, decision, why).
   (blocks, functions, renpy.random, a mini-game), then 6 Oops! Fixing
   Mistakes, 7 Set the Scene, 8 Lights Camera Action, 9 Sound On, 10 Make
   It Yours, 11 Share It.
+- 2026-12-07: all 12 tutorial lessons written (0-11). Ends with a
+  certificate once every lesson is done. Starter pack (raccoon Jordan, owl
+  Sam, school backgrounds, synthesized sounds) is original placeholder
+  content students may use in their games.
