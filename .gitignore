@@ -6,3 +6,8 @@
 # Downloaded Ren'Py SDK (see scripts/fetch-sdk.sh)
 /vendor/
 /dist/
+# Run logs written by Ren'Py
+log.txt
+traceback.txt
+errors.txt
+lint.txt
